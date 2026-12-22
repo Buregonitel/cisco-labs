@@ -8,8 +8,8 @@
 
 | Раздел | Курс | Лабораторных работ | Статус |
 |--------|------|--------------------|--------|
-| [Networking Basics](./networking-basics) | Networking Basics | 12 | ✅ Completed |
-| [Endpoint Security](./endpoint-security) | Endpoint Security | 23 | ✅ Completed |
+| [Networking Basics](./networking-basics) | Networking Basics | 12 | Completed |
+| [Endpoint Security](./endpoint-security) | Endpoint Security | 23 | Completed |
 
 ## Сертификаты
 
